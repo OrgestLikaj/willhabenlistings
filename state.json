@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-11T10:08:41.142399+01:00",
+  "last_run": "2026-12-12T04:17:07.864943+01:00",
   "last_result": {
-    "raw": 34,
-    "eligible": 22,
-    "new": 0,
-    "notified": 0,
-    "rejected": 0
+    "raw": 35,
+    "eligible": 25,
+    "new": 3,
+    "notified": 2,
+    "rejected": 1
   }
 }
